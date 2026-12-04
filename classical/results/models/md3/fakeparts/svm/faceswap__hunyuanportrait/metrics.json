@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.8955195604811973,
+ "ap": 0.5942823741941634,
+ "recall_at_fpr": 0.057971014492753624,
+ "fpr_test": 0.006535947712418301,
+ "window_auroc": 0.866291898226564,
+ "n_fake_clips": 69,
+ "n_real_clips": 306,
+ "n_short_windows_test": 1,
+ "threshold": 1.6348124552295227,
+ "method": "svm",
+ "fold": "faceswap/hunyuanportrait",
+ "n_features_full": 55,
+ "params": {
+  "full": {
+   "m__C": "30",
+   "m__gamma": "0.003"
+  },
+  "reduced": {
+   "m__C": "30",
+   "m__gamma": "0.003"
+  }
+ },
+ "seconds": 54.9,
+ "config_hash": "ddda653dba0b"
+}

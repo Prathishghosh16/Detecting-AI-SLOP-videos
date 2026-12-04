@@ -1,0 +1,321 @@
+dataset,generator,set,n_features,auroc
+fakeparts,faceswap/hunyuanportrait,all 55,55,0.9237472766884532
+fakeparts,faceswap/hunyuanportrait,without A,37,0.9053234820498247
+fakeparts,faceswap/hunyuanportrait,only A,18,0.6365918348015535
+fakeparts,faceswap/hunyuanportrait,without B,42,0.937719048972246
+fakeparts,faceswap/hunyuanportrait,only B,13,0.7123709387136498
+fakeparts,faceswap/hunyuanportrait,without C,38,0.845694799658994
+fakeparts,faceswap/hunyuanportrait,only C,17,0.9174481386757601
+fakeparts,faceswap/hunyuanportrait,without D,48,0.8288813109784977
+fakeparts,faceswap/hunyuanportrait,only D,7,0.9090650753054845
+fakeparts,faceswap/hunyuanportrait,leak-free,43,0.9248839632471346
+fakeparts,faceswap/insightface,all 55,55,0.9649048025007103
+fakeparts,faceswap/insightface,without A,37,0.9625367055034574
+fakeparts,faceswap/insightface,only A,18,0.7806194941744815
+fakeparts,faceswap/insightface,without B,42,0.9654731457800512
+fakeparts,faceswap/insightface,only B,13,0.8441792175807522
+fakeparts,faceswap/insightface,without C,38,0.9479018660604338
+fakeparts,faceswap/insightface,only C,17,0.9569479965899403
+fakeparts,faceswap/insightface,without D,48,0.9682201382968646
+fakeparts,faceswap/insightface,only D,7,0.9534432130340059
+fakeparts,faceswap/insightface,leak-free,43,0.9687884815762053
+fakeparts,faceswap/liveportrait,all 55,55,0.8519939376716871
+fakeparts,faceswap/liveportrait,without A,37,0.8400587288055319
+fakeparts,faceswap/liveportrait,only A,18,0.698446528369802
+fakeparts,faceswap/liveportrait,without B,42,0.8434214265416311
+fakeparts,faceswap/liveportrait,only B,13,0.7063559723406271
+fakeparts,faceswap/liveportrait,without C,38,0.8533674339300938
+fakeparts,faceswap/liveportrait,only C,17,0.9055129298096051
+fakeparts,faceswap/liveportrait,without D,48,0.8047740835464621
+fakeparts,faceswap/liveportrait,only D,7,0.9274888699441131
+fakeparts,faceswap/liveportrait,leak-free,43,0.8441792175807521
+fakeparts,inpainting/diffueraser,all 55,55,0.6602728047740836
+fakeparts,inpainting/diffueraser,without A,37,0.6773704650942503
+fakeparts,inpainting/diffueraser,only A,18,0.5754475703324808
+fakeparts,inpainting/diffueraser,without B,42,0.6814435919295254
+fakeparts,inpainting/diffueraser,only B,13,0.5413943355119826
+fakeparts,inpainting/diffueraser,without C,38,0.6145211707871555
+fakeparts,inpainting/diffueraser,only C,17,0.7174860282277161
+fakeparts,inpainting/diffueraser,without D,48,0.6659562375674908
+fakeparts,inpainting/diffueraser,only D,7,0.6326607937861134
+fakeparts,inpainting/diffueraser,leak-free,43,0.6703608979823814
+fakeparts,inpainting/propainter,all 55,55,0.7124183006535948
+fakeparts,inpainting/propainter,without A,37,0.7126105344098423
+fakeparts,inpainting/propainter,only A,18,0.5634851980007689
+fakeparts,inpainting/propainter,without B,42,0.7209246443675509
+fakeparts,inpainting/propainter,only B,13,0.5334967320261439
+fakeparts,inpainting/propainter,without C,38,0.632641291810842
+fakeparts,inpainting/propainter,only C,17,0.676518646674356
+fakeparts,inpainting/propainter,without D,48,0.6848327566320647
+fakeparts,inpainting/propainter,only D,7,0.6930026912725874
+fakeparts,inpainting/propainter,leak-free,43,0.7021337946943482
+fakeparts,inpainting/rovi,all 55,55,0.740965013456363
+fakeparts,inpainting/rovi,without A,37,0.748558246828143
+fakeparts,inpainting/rovi,only A,18,0.6093810073048826
+fakeparts,inpainting/rovi,without B,42,0.7809496347558631
+fakeparts,inpainting/rovi,only B,13,0.5579584775086506
+fakeparts,inpainting/rovi,without C,38,0.6967031910803537
+fakeparts,inpainting/rovi,only C,17,0.7933487120338332
+fakeparts,inpainting/rovi,without D,48,0.7207804690503653
+fakeparts,inpainting/rovi,only D,7,0.7685024990388312
+fakeparts,inpainting/rovi,leak-free,43,0.7574009996155324
+fakeparts,interpolation/framer,all 55,55,0.800557477893118
+fakeparts,interpolation/framer,without A,37,0.8228085351787775
+fakeparts,interpolation/framer,only A,18,0.6914167627835448
+fakeparts,interpolation/framer,without B,42,0.8176182237600923
+fakeparts,interpolation/framer,only B,13,0.8043540945790081
+fakeparts,interpolation/framer,without C,38,0.7918108419838523
+fakeparts,interpolation/framer,only C,17,0.6970876585928489
+fakeparts,interpolation/framer,without D,48,0.7741253364090733
+fakeparts,interpolation/framer,only D,7,0.7940215301806998
+fakeparts,interpolation/framer,leak-free,43,0.8063244905805459
+fakeparts,it2v/opensora,all 55,55,0.961312956555171
+fakeparts,it2v/opensora,without A,37,0.9436755094194541
+fakeparts,it2v/opensora,only A,18,0.7639850057670127
+fakeparts,it2v/opensora,without B,42,0.9405036524413687
+fakeparts,it2v/opensora,only B,13,0.8649077277970012
+fakeparts,it2v/opensora,without C,38,0.9525663206459055
+fakeparts,it2v/opensora,only C,17,0.8069011918492887
+fakeparts,it2v/opensora,without D,48,0.9352172241445598
+fakeparts,it2v/opensora,only D,7,0.8240580545943871
+fakeparts,it2v/opensora,leak-free,43,0.955161476355248
+fakeparts,it2v/wan21,all 55,55,0.8689926951172626
+fakeparts,it2v/wan21,without A,37,0.8613994617454824
+fakeparts,it2v/wan21,only A,18,0.6710880430603614
+fakeparts,it2v/wan21,without B,42,0.8552479815455594
+fakeparts,it2v/wan21,only B,13,0.7109284890426759
+fakeparts,it2v/wan21,without C,38,0.8254517493271818
+fakeparts,it2v/wan21,only C,17,0.7344771241830065
+fakeparts,it2v/wan21,without D,48,0.8317474048442907
+fakeparts,it2v/wan21,only D,7,0.7275086505190311
+fakeparts,it2v/wan21,leak-free,43,0.8745674740484429
+fakeparts,outpainting/akira,all 55,55,0.8988850442137639
+fakeparts,outpainting/akira,without A,37,0.8900422914263745
+fakeparts,outpainting/akira,only A,18,0.784842368319877
+fakeparts,outpainting/akira,without B,42,0.811514801999231
+fakeparts,outpainting/akira,only B,13,0.9316608996539792
+fakeparts,outpainting/akira,without C,38,0.9184928873510189
+fakeparts,outpainting/akira,only C,17,0.7531718569780852
+fakeparts,outpainting/akira,without D,48,0.9138792772010764
+fakeparts,outpainting/akira,only D,7,0.7468281430219147
+fakeparts,outpainting/akira,leak-free,43,0.8632737408688966
+fakeparts,style/anyv2v,all 55,55,0.8286716647443291
+fakeparts,style/anyv2v,without A,37,0.8203094963475587
+fakeparts,style/anyv2v,only A,18,0.7303921568627452
+fakeparts,style/anyv2v,without B,42,0.8405420991926181
+fakeparts,style/anyv2v,only B,13,0.804834678969627
+fakeparts,style/anyv2v,without C,38,0.8384275278738946
+fakeparts,style/anyv2v,only C,17,0.5667531718569782
+fakeparts,style/anyv2v,without D,48,0.742839292579777
+fakeparts,style/anyv2v,only D,7,0.845876585928489
+fakeparts,style/anyv2v,leak-free,43,0.8566897347174163
+fakeparts,style/rave,all 55,55,0.9319492502883507
+fakeparts,style/rave,without A,37,0.9012879661668589
+fakeparts,style/rave,only A,18,0.8603902345251826
+fakeparts,style/rave,without B,42,0.9159457900807382
+fakeparts,style/rave,only B,13,0.897875816993464
+fakeparts,style/rave,without C,38,0.9398308342945022
+fakeparts,style/rave,only C,17,0.8118031526336025
+fakeparts,style/rave,without D,48,0.9156093810073049
+fakeparts,style/rave,only D,7,0.8200692041522493
+fakeparts,style/rave,leak-free,43,0.9353613994617455
+fakeparts,t2v/allegro,all 55,55,0.936082276047674
+fakeparts,t2v/allegro,without A,37,0.9249807766243753
+fakeparts,t2v/allegro,only A,18,0.6724336793540946
+fakeparts,t2v/allegro,without B,42,0.9098904267589388
+fakeparts,t2v/allegro,only B,13,0.7577374086889659
+fakeparts,t2v/allegro,without C,38,0.9244521337946944
+fakeparts,t2v/allegro,only C,17,0.7150615148019993
+fakeparts,t2v/allegro,without D,48,0.9026336024605921
+fakeparts,t2v/allegro,only D,7,0.9156574394463668
+fakeparts,t2v/allegro,leak-free,43,0.9350249903883122
+fakeparts,t2v/cogvideox,all 55,55,0.9627066512879662
+fakeparts,t2v/cogvideox,without A,37,0.9649653979238755
+fakeparts,t2v/cogvideox,only A,18,0.849240676662822
+fakeparts,t2v/cogvideox,without B,42,0.9566993464052287
+fakeparts,t2v/cogvideox,only B,13,0.9479046520569012
+fakeparts,t2v/cogvideox,without C,38,0.9555459438677432
+fakeparts,t2v/cogvideox,only C,17,0.9190215301806998
+fakeparts,t2v/cogvideox,without D,48,0.9467031910803536
+fakeparts,t2v/cogvideox,only D,7,0.9331026528258362
+fakeparts,t2v/cogvideox,leak-free,43,0.964677047289504
+fakeparts,t2v/hunyuanvideo,all 55,55,0.9619857747020376
+fakeparts,t2v/hunyuanvideo,without A,37,0.9471837754709727
+fakeparts,t2v/hunyuanvideo,only A,18,0.8570261437908497
+fakeparts,t2v/hunyuanvideo,without B,42,0.9488658208381392
+fakeparts,t2v/hunyuanvideo,only B,13,0.8857650903498655
+fakeparts,t2v/hunyuanvideo,without C,38,0.9592945021145713
+fakeparts,t2v/hunyuanvideo,only C,17,0.8511149557862361
+fakeparts,t2v/hunyuanvideo,without D,48,0.9526143790849674
+fakeparts,t2v/hunyuanvideo,only D,7,0.8366493656286045
+fakeparts,t2v/hunyuanvideo,leak-free,43,0.957948865820838
+fakeparts,t2v/ltx_video,all 55,55,0.9687139561707035
+fakeparts,t2v/ltx_video,without A,37,0.9717416378316032
+fakeparts,t2v/ltx_video,only A,18,0.891147635524798
+fakeparts,t2v/ltx_video,without B,42,0.9641003460207612
+fakeparts,t2v/ltx_video,only B,13,0.9282487504805844
+fakeparts,t2v/ltx_video,without C,38,0.948961937716263
+fakeparts,t2v/ltx_video,only C,17,0.8705305651672434
+fakeparts,t2v/ltx_video,without D,48,0.9449250288350635
+fakeparts,t2v/ltx_video,only D,7,0.8928777393310265
+fakeparts,t2v/ltx_video,leak-free,43,0.970876585928489
+fakeparts,t2v/mochi,all 55,55,0.9092656670511342
+fakeparts,t2v/mochi,without A,37,0.8796616685890042
+fakeparts,t2v/mochi,only A,18,0.7745578623606305
+fakeparts,t2v/mochi,without B,42,0.8793733179546328
+fakeparts,t2v/mochi,only B,13,0.8271818531334103
+fakeparts,t2v/mochi,without C,38,0.8956170703575548
+fakeparts,t2v/mochi,only C,17,0.7669165705497886
+fakeparts,t2v/mochi,without D,48,0.9015763168012303
+fakeparts,t2v/mochi,only D,7,0.7497116493656285
+fakeparts,t2v/mochi,leak-free,43,0.8961457131872357
+fakeparts,t2v/opensora,all 55,55,0.9301230296039985
+fakeparts,t2v/opensora,without A,37,0.9177720107650903
+fakeparts,t2v/opensora,only A,18,0.6702710495963091
+fakeparts,t2v/opensora,without B,42,0.8975874663590927
+fakeparts,t2v/opensora,only B,13,0.8203575547866205
+fakeparts,t2v/opensora,without C,38,0.9047962322183776
+fakeparts,t2v/opensora,only C,17,0.7792195309496348
+fakeparts,t2v/opensora,without D,48,0.9108515955401768
+fakeparts,t2v/opensora,only D,7,0.8406382160707421
+fakeparts,t2v/opensora,leak-free,43,0.9282968089196463
+fakeparts,t2v/sora_1080p,all 55,55,0.846837754709727
+fakeparts,t2v/sora_1080p,without A,37,0.8227124183006536
+fakeparts,t2v/sora_1080p,only A,18,0.5737697039600154
+fakeparts,t2v/sora_1080p,without B,42,0.8343425605536332
+fakeparts,t2v/sora_1080p,only B,13,0.5180699730872741
+fakeparts,t2v/sora_1080p,without C,38,0.7923394848135332
+fakeparts,t2v/sora_1080p,only C,17,0.653162245290273
+fakeparts,t2v/sora_1080p,without D,48,0.7914263744713571
+fakeparts,t2v/sora_1080p,only D,7,0.7099192618223761
+fakeparts,t2v/sora_1080p,leak-free,43,0.8424644367550943
+fakeparts,t2v/sora_720p,all 55,55,0.8003171856978086
+fakeparts,t2v/sora_720p,without A,37,0.779123414071511
+fakeparts,t2v/sora_720p,only A,18,0.6027970011534025
+fakeparts,t2v/sora_720p,without B,42,0.7876778162245289
+fakeparts,t2v/sora_720p,only B,13,0.6268742791234141
+fakeparts,t2v/sora_720p,without C,38,0.7939254133025759
+fakeparts,t2v/sora_720p,only C,17,0.5952518262206844
+fakeparts,t2v/sora_720p,without D,48,0.7566320645905422
+fakeparts,t2v/sora_720p,only D,7,0.7683583237216454
+fakeparts,t2v/sora_720p,leak-free,43,0.7952710495963091
+fakeparts,t2v/veo2,all 55,55,0.8863417916186082
+fakeparts,t2v/veo2,without A,37,0.8689926951172626
+fakeparts,t2v/veo2,only A,18,0.49586697424067666
+fakeparts,t2v/veo2,without B,42,0.8552960399846213
+fakeparts,t2v/veo2,only B,13,0.582564398308343
+fakeparts,t2v/veo2,without C,38,0.8617358708189159
+fakeparts,t2v/veo2,only C,17,0.799692425990004
+fakeparts,t2v/veo2,without D,48,0.8448673587081892
+fakeparts,t2v/veo2,only D,7,0.8640426758938871
+fakeparts,t2v/veo2,leak-free,43,0.8884083044982699
+fakeparts,t2v/wan21,all 55,55,0.9112360630526721
+fakeparts,t2v/wan21,without A,37,0.8954248366013071
+fakeparts,t2v/wan21,only A,18,0.7665801614763552
+fakeparts,t2v/wan21,without B,42,0.8840349865436371
+fakeparts,t2v/wan21,only B,13,0.8589484813533257
+fakeparts,t2v/wan21,without C,38,0.9042675893886967
+fakeparts,t2v/wan21,only C,17,0.803440984236832
+fakeparts,t2v/wan21,without D,48,0.8966743560169166
+fakeparts,t2v/wan21,only D,7,0.7898885044213764
+fakeparts,t2v/wan21,leak-free,43,0.919357939254133
+genvideo,Crafter,all 55,55,0.966731463482366
+genvideo,Crafter,without A,37,0.9629362214199759
+genvideo,Crafter,only A,18,0.9147644172914933
+genvideo,Crafter,without B,42,0.9515134684809775
+genvideo,Crafter,only B,13,0.8725354068314357
+genvideo,Crafter,without C,38,0.9542719614921781
+genvideo,Crafter,only C,17,0.8819216884198835
+genvideo,Crafter,without D,48,0.961066370452652
+genvideo,Crafter,only D,7,0.8331759696380635
+genvideo,Crafter,leak-free,43,0.9669536239933352
+genvideo,Gen2,all 55,55,0.9915143846067959
+genvideo,Gen2,without A,37,0.9903234210428375
+genvideo,Gen2,only A,18,0.9110871264282259
+genvideo,Gen2,without B,42,0.9809073653652909
+genvideo,Gen2,only B,13,0.9341062190628605
+genvideo,Gen2,without C,38,0.986750530350962
+genvideo,Gen2,only C,17,0.9170791618593918
+genvideo,Gen2,without D,48,0.9837172950240053
+genvideo,Gen2,only D,7,0.8480032751498008
+genvideo,Gen2,leak-free,43,0.9920354311660278
+genvideo,HotShot,all 55,55,0.9868262714548104
+genvideo,HotShot,without A,37,0.980746089049338
+genvideo,HotShot,only A,18,0.9325479764392932
+genvideo,HotShot,without B,42,0.9827094812844386
+genvideo,HotShot,only B,13,0.9311546013047058
+genvideo,HotShot,without C,38,0.9652922921020963
+genvideo,HotShot,only C,17,0.9350180505415163
+genvideo,HotShot,without D,48,0.9801760719488252
+genvideo,HotShot,only D,7,0.8789663689910698
+genvideo,HotShot,leak-free,43,0.9863512572043828
+genvideo,Lavie,all 55,55,0.8742044735568871
+genvideo,Lavie,without A,37,0.8685473966280846
+genvideo,Lavie,only A,18,0.7459525847631099
+genvideo,Lavie,without B,42,0.8499199821355466
+genvideo,Lavie,only B,13,0.7647288697011426
+genvideo,Lavie,without C,38,0.838643045889315
+genvideo,Lavie,only C,17,0.852748520599948
+genvideo,Lavie,without D,48,0.8675053035096209
+genvideo,Lavie,only D,7,0.7808627042316425
+genvideo,Lavie,leak-free,43,0.8887379507983177
+genvideo,ModelScope,all 55,55,0.9403621478723102
+genvideo,ModelScope,without A,37,0.9269166263964297
+genvideo,ModelScope,only A,18,0.8359816936240371
+genvideo,ModelScope,without B,42,0.9344211034992466
+genvideo,ModelScope,only B,13,0.7296682680007959
+genvideo,ModelScope,without C,38,0.9101736831632509
+genvideo,ModelScope,only C,17,0.9133289746723898
+genvideo,ModelScope,without D,48,0.9346200858466699
+genvideo,ModelScope,only D,7,0.8978652036726457
+genvideo,ModelScope,leak-free,43,0.9384007504477103
+genvideo,MoonValley,all 55,55,0.9655737094793255
+genvideo,MoonValley,without A,37,0.9599352413562098
+genvideo,MoonValley,only A,18,0.886858461423946
+genvideo,MoonValley,without B,42,0.9526033719155905
+genvideo,MoonValley,only B,13,0.8488778890170829
+genvideo,MoonValley,without C,38,0.9403401689679557
+genvideo,MoonValley,only C,17,0.8803639882392349
+genvideo,MoonValley,without D,48,0.9588559306263723
+genvideo,MoonValley,only D,7,0.8363169451784586
+genvideo,MoonValley,leak-free,43,0.9676392869105661
+genvideo,MorphStudio,all 55,55,0.9549430713690642
+genvideo,MorphStudio,without A,37,0.9403290752568731
+genvideo,MorphStudio,only A,18,0.8269925020827548
+genvideo,MorphStudio,without B,42,0.9335601221882812
+genvideo,MorphStudio,only B,13,0.7772146625937241
+genvideo,MorphStudio,without C,38,0.9172452096639823
+genvideo,MorphStudio,only C,17,0.8947167453485143
+genvideo,MorphStudio,without D,48,0.9402596500971953
+genvideo,MorphStudio,only D,7,0.8678144959733407
+genvideo,MorphStudio,leak-free,43,0.9552901971674534
+genvideo,Show_1,all 55,55,0.9153880866425992
+genvideo,Show_1,without A,37,0.9025270758122743
+genvideo,Show_1,only A,18,0.9436202617328521
+genvideo,Show_1,without B,42,0.911326714801444
+genvideo,Show_1,only B,13,0.9261337996389891
+genvideo,Show_1,without C,38,0.9309566787003609
+genvideo,Show_1,only C,17,0.7863831227436823
+genvideo,Show_1,without D,48,0.9189417870036102
+genvideo,Show_1,only D,7,0.7671198104693142
+genvideo,Show_1,leak-free,43,0.9040500902527075
+genvideo,Sora,all 55,55,0.9151624548736462
+genvideo,Sora,without A,37,0.8992392986075297
+genvideo,Sora,only A,18,0.8339350180505415
+genvideo,Sora,without B,42,0.8599793708096958
+genvideo,Sora,only B,13,0.7621196493037649
+genvideo,Sora,without C,38,0.9178700361010831
+genvideo,Sora,only C,17,0.6995229499742136
+genvideo,Sora,without D,48,0.8785456420835482
+genvideo,Sora,only D,7,0.7416838576585869
+genvideo,Sora,leak-free,43,0.8940820010314595
+genvideo,WildScrape,all 55,55,0.8967955636607242
+genvideo,WildScrape,without A,37,0.8790055454240946
+genvideo,WildScrape,only A,18,0.8691614872157505
+genvideo,WildScrape,without B,42,0.8969072164948455
+genvideo,WildScrape,only B,13,0.8302876921359187
+genvideo,WildScrape,without C,38,0.8752093490639771
+genvideo,WildScrape,only C,17,0.8279057650080017
+genvideo,WildScrape,without D,48,0.9009081097175183
+genvideo,WildScrape,only D,7,0.7869850013026163
+genvideo,WildScrape,leak-free,43,0.9028434255089508

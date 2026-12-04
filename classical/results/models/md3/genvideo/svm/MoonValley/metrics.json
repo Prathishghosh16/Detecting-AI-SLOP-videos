@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.962670735792177,
+ "ap": 0.951511477050918,
+ "recall_at_fpr": 0.6237113402061856,
+ "fpr_test": 0.010830324909747292,
+ "window_auroc": 0.9399520424493443,
+ "n_fake_clips": 194,
+ "n_real_clips": 277,
+ "n_short_windows_test": 0,
+ "threshold": 0.6191508041833014,
+ "method": "svm",
+ "fold": "MoonValley",
+ "n_features_full": 55,
+ "params": {
+  "full": {
+   "m__C": "30",
+   "m__gamma": "scale"
+  },
+  "reduced": {
+   "m__C": "30",
+   "m__gamma": "scale"
+  }
+ },
+ "seconds": 61.4,
+ "config_hash": "ddda653dba0b"
+}

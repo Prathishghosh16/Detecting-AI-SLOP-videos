@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.7588427527873896,
+ "ap": 0.5197568676448899,
+ "recall_at_fpr": 0.04411764705882353,
+ "fpr_test": 0.0,
+ "window_auroc": 0.7392714635088171,
+ "n_fake_clips": 68,
+ "n_real_clips": 306,
+ "n_short_windows_test": 1,
+ "threshold": 1.366766618034875,
+ "method": "svm43",
+ "fold": "inpainting/rovi",
+ "n_features_full": 43,
+ "params": {
+  "full": {
+   "m__C": "3",
+   "m__gamma": "0.03"
+  },
+  "reduced": {
+   "m__C": "3",
+   "m__gamma": "scale"
+  }
+ },
+ "seconds": 43.2,
+ "config_hash": "ddda653dba0b"
+}

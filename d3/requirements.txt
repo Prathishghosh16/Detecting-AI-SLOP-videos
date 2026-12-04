@@ -1,0 +1,17 @@
+# Pinned. torch/transformers/opencv/pandas/sklearn match the D3 repo's requirements.txt.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.0
+huggingface_hub==0.36.2
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+pandas==2.3.3
+scikit-learn==1.7.2
+av==15.1.0
+imageio-ffmpeg==0.7.0
+remotezip==0.12.6
+pyyaml==6.0.3
+tqdm==4.70.1
+matplotlib==3.11.2
+pytest==9.2.0
+albumentations==2.0.8   # test-only: parity check against the repo's preprocessing

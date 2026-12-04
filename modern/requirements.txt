@@ -1,0 +1,8 @@
+# Modern pipeline (Mac). Install order: pip install -r classical/requirements.txt -r modern/requirements.txt
+#   then: pip install -e classical -e modern
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+safetensors==0.8.0
+kaggle==2.2.5
+six==1.17.0

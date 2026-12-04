@@ -1,0 +1,6 @@
+MSRVTT/msrvtt_1
+MSRVTT/msrvtt_10
+HotShot/hotshot_1
+Show_1/show1_1
+WildScrape/D10
+Lavie/lavie_1

@@ -1,0 +1,51 @@
+# --- Data (videos, frames, embeddings, features, HF caches) ---
+data/
+**/data/
+
+# --- Model weights and binary arrays ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.parquet
+
+# --- Media ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# --- Bulky result folders (per-run model dumps and dry-run features) ---
+modern/results/runs/
+modern/results/runs_archive_*/
+d3/results/dryrun/features/
+
+# --- Archives and bundles ---
+*.tar.gz
+*.tgz
+*.zip
+
+# --- Python / tooling caches ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# --- Logs ---
+*.log
+
+# --- Secrets ---
+.env
+*.token
+kaggle.json
+
+# --- OS ---
+.DS_Store

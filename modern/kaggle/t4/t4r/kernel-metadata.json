@@ -1,0 +1,3 @@
+{"id": "prathishghosh/smai-t4r", "title": "smai-t4r", "code_file": "t4_job.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": ["prathishghosh/smai-code"], "competition_sources": [], "kernel_sources": []}

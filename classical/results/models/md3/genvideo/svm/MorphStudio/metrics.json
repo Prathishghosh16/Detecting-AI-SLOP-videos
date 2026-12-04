@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.9504651485698417,
+ "ap": 0.914677394771801,
+ "recall_at_fpr": 0.5769230769230769,
+ "fpr_test": 0.007220216606498195,
+ "window_auroc": 0.9260324513032094,
+ "n_fake_clips": 104,
+ "n_real_clips": 277,
+ "n_short_windows_test": 0,
+ "threshold": 0.6929423265249927,
+ "method": "svm",
+ "fold": "MorphStudio",
+ "n_features_full": 55,
+ "params": {
+  "full": {
+   "m__C": "30",
+   "m__gamma": "scale"
+  },
+  "reduced": {
+   "m__C": "30",
+   "m__gamma": "0.003"
+  }
+ },
+ "seconds": 46.6,
+ "config_hash": "ddda653dba0b"
+}

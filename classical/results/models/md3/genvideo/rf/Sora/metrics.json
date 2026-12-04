@@ -1,0 +1,29 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.8965317173800929,
+ "ap": 0.6606843826961427,
+ "recall_at_fpr": 0.10714285714285714,
+ "fpr_test": 0.0036101083032490976,
+ "window_auroc": 0.8384266032354148,
+ "n_fake_clips": 56,
+ "n_real_clips": 277,
+ "n_short_windows_test": 0,
+ "threshold": 0.7443025823504008,
+ "method": "rf",
+ "fold": "Sora",
+ "n_features_full": 55,
+ "params": {
+  "full": {
+   "max_depth": "None",
+   "max_features": "0.3",
+   "min_samples_leaf": "5"
+  },
+  "reduced": {
+   "max_depth": "None",
+   "max_features": "0.3",
+   "min_samples_leaf": "5"
+  }
+ },
+ "seconds": 131.8,
+ "config_hash": "ddda653dba0b"
+}

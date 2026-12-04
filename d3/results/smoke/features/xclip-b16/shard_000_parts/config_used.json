@@ -1,0 +1,35 @@
+{
+ "cfg": {
+  "fps": 8,
+  "segment_seconds": 3,
+  "window_mode": "repo",
+  "window_seed": 42,
+  "min_frames": 8,
+  "max_frames": 16,
+  "crop_fraction": 0.1,
+  "resize": 224,
+  "color_order": "bgr",
+  "normalization": "imagenet",
+  "encoder": "xclip-b16",
+  "dt": 0.125,
+  "metric": "l2"
+ },
+ "ffmpeg": "ffmpeg version 7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+ "args": {
+  "shard": 0,
+  "num_shards": 1,
+  "encoder": "xclip-b16",
+  "out": "results/smoke/features",
+  "manifest": "data/manifest.csv",
+  "config": "configs/d3_xclip.yaml",
+  "tag": "",
+  "override": [],
+  "ids_file": "results/smoke/ids.txt",
+  "video_dir": null,
+  "limit": null,
+  "workers": 3,
+  "flush_every": 2,
+  "device": null,
+  "finalize": false
+ }
+}

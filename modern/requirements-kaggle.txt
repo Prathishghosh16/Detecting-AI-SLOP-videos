@@ -1,0 +1,6 @@
+# Kaggle (T1-c): keep the image's own torch/torchvision (log their versions); pin transformers like the Mac.
+transformers==4.57.6
+av==15.1.0
+remotezip==0.12.6
+huggingface_hub==0.36.2
+pyyaml==6.0.3

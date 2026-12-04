@@ -1,0 +1,5 @@
+class,n,fps_med,unique_fps_p10,dur_med,short_side_med,bitrate_kbps_med,dup_ratio_med
+fakeparts:fake,690,24.0,5.14,5.16,576.0,1192.65,0.0
+fakeparts:real,400,14.99,5.17,5.04,360.0,909.3,0.0
+genvideo:fake,300,8.0,8.02,2.54,576.0,2166.0,0.0
+genvideo:real,200,3.0,2.25,13.67,224.0,106.96,0.04

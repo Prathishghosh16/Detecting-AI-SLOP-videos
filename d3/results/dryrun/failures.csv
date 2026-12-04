@@ -1,0 +1,2 @@
+id,decode_ok,fetch_s,error,detail,generator
+WildScrape/D703,False,1.8900000000000001,insufficient_frames,7 frames < 8,WildScrape

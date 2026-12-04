@@ -1,0 +1,29 @@
+{
+ "video_id": "genvideo/Crafter/Crafter_1244",
+ "timestamps_equal": true,
+ "1_decode": {
+  "max_abs_pixel_diff": 3,
+  "mean_abs_pixel_diff": 0.6745,
+  "share_pixels_differing": 0.6082
+ },
+ "2_resize_from_same_raw": {
+  "max_abs_diff": 0,
+  "share_differing": 0.0
+ },
+ "3_encoder_facebook/dinov2-small": {
+  "max_rel_diff": 5.921207957726438e-06,
+  "min_token_cos": 0.9999997615814209
+ },
+ "decode_effect_on_cls_facebook/dinov2-small": {
+  "min_cos": 0.9993941187858582,
+  "max_rel_diff": 0.04356560483574867
+ },
+ "3_encoder_openai/clip-vit-base-patch16": {
+  "max_rel_diff": 3.822019789367914e-05,
+  "min_token_cos": 0.9999997615814209
+ },
+ "decode_effect_on_cls_openai/clip-vit-base-patch16": {
+  "min_cos": 0.9971712231636047,
+  "max_rel_diff": 0.055623702704906464
+ }
+}

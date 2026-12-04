@@ -1,0 +1,4 @@
+{"id": "prathishghosh/smai-train34", "title": "smai-train34", "code_file": "train_job.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": ["prathishghosh/smai-code"], "competition_sources": [],
+ "kernel_sources": ["prathishghosh/smai-t4a", "prathishghosh/smai-t4r", "prathishghosh/smai-t4b"]}

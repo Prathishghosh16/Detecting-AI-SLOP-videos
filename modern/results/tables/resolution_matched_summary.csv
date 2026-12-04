@@ -1,0 +1,31 @@
+dataset,pipeline,model,operating_point,folds,auroc,precision,recall,f1,n_real,n_fake
+fakeparts,classical,SVM-43,bestf1_val,10,0.816,0.616,0.78,0.682,90.7,63.9
+fakeparts,classical,SVM-43,fpr1_val,10,0.816,1.0,0.119,0.206,90.7,63.9
+fakeparts,classical,SVM-43,fpr5_val,10,0.816,0.839,0.441,0.557,90.7,63.9
+fakeparts,classical,SVM-55,bestf1_val,10,0.81,0.628,0.766,0.682,90.7,63.9
+fakeparts,classical,SVM-55,fpr1_val,10,0.81,0.958,0.164,0.263,90.7,63.9
+fakeparts,classical,SVM-55,fpr5_val,10,0.81,0.808,0.422,0.528,90.7,63.9
+fakeparts,modern,"probe [dinov2-small, std]",bestf1_val,10,0.833,0.686,0.702,0.678,90.7,63.9
+fakeparts,modern,"probe [dinov2-small, std]",fpr1_val,10,0.833,1.0,0.279,0.401,90.7,63.9
+fakeparts,modern,"probe [dinov2-small, std]",fpr5_val,10,0.833,0.874,0.543,0.634,90.7,63.9
+fakeparts,modern,"tcn [clip-vit-base-patch16, std]",bestf1_val,10,0.921,0.861,0.776,0.792,90.7,63.9
+fakeparts,modern,"tcn [clip-vit-base-patch16, std]",fpr1_val,10,0.921,0.978,0.5,0.624,90.7,63.9
+fakeparts,modern,"tcn [clip-vit-base-patch16, std]",fpr5_val,10,0.921,0.925,0.697,0.766,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, qeq]",bestf1_val,10,0.826,0.677,0.687,0.668,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, qeq]",fpr1_val,10,0.826,0.942,0.22,0.339,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, qeq]",fpr5_val,10,0.826,0.834,0.497,0.604,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, std]",bestf1_val,10,0.835,0.719,0.664,0.665,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, std]",fpr1_val,10,0.835,0.897,0.3,0.42,90.7,63.9
+fakeparts,modern,"tcn [dinov2-small, std]",fpr5_val,10,0.835,0.834,0.539,0.625,90.7,63.9
+fakeparts,modern,"tcn_cf [dinov2-small, std]",bestf1_val,10,0.862,0.71,0.748,0.722,90.7,63.9
+fakeparts,modern,"tcn_cf [dinov2-small, std]",fpr1_val,10,0.862,0.898,0.392,0.513,90.7,63.9
+fakeparts,modern,"tcn_cf [dinov2-small, std]",fpr5_val,10,0.862,0.839,0.591,0.672,90.7,63.9
+fakeparts,modern,"tcn_late_svm43 [dinov2-small, std]",bestf1_val,10,0.868,0.764,0.765,0.747,90.7,63.9
+fakeparts,modern,"tcn_late_svm43 [dinov2-small, std]",fpr1_val,10,0.868,0.87,0.379,0.495,90.7,63.9
+fakeparts,modern,"tcn_late_svm43 [dinov2-small, std]",fpr5_val,10,0.868,0.871,0.584,0.667,90.7,63.9
+fakeparts,modern,"transformer [dinov2-small, std]",bestf1_val,10,0.823,0.732,0.608,0.64,90.7,63.9
+fakeparts,modern,"transformer [dinov2-small, std]",fpr1_val,10,0.823,0.969,0.289,0.412,90.7,63.9
+fakeparts,modern,"transformer [dinov2-small, std]",fpr5_val,10,0.823,0.859,0.493,0.599,90.7,63.9
+fakeparts,modern,"transformer_late_svm43 [dinov2-small, std]",bestf1_val,10,0.865,0.724,0.758,0.725,90.7,63.9
+fakeparts,modern,"transformer_late_svm43 [dinov2-small, std]",fpr1_val,10,0.865,0.858,0.319,0.437,90.7,63.9
+fakeparts,modern,"transformer_late_svm43 [dinov2-small, std]",fpr5_val,10,0.865,0.868,0.532,0.632,90.7,63.9

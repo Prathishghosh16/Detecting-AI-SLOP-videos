@@ -1,0 +1,5 @@
+probe,features,auroc,n_pos,n_neg
+(i) S3 cut vs no-cut (all real),45 feats,0.9972068072512024,318,340
+(ii) S2 cut+fake vs S3 cut-only,45 feats,0.6652010166787258,339,318
+(i) S3 cut vs no-cut (all real),55 feats,0.9981502034776175,318,340
+(ii) S2 cut+fake vs S3 cut-only,55 feats,0.6740134691378639,339,318

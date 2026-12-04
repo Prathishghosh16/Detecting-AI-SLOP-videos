@@ -1,0 +1,64 @@
+# Modern pipeline — single source of truth (spec §2). Values set to PENDING await a user decision
+# (modern/CLAUDE.md §15 / §0.5); modern.config.pending_keys() lists them, and extraction (T4) must refuse to run
+# while any `embed.*` key is PENDING.
+seed: 42
+
+inherit:                      # read from classical, never redefined (spec §2, §4)
+  classical_config: ../classical/configs/classical.yaml   # f*, max_seconds, min_frames, windows, alpha, splices
+  manifest: ../classical/data/manifest.parquet
+  splices: ../classical/data/splices
+
+encoders:                     # [DECISION M1]
+  main: facebook/dinov2-small           # verified 2026-11-30: 384-d, patch 14, 16x16 grid at 224
+  comparison: openai/clip-vit-base-patch16   # 768-d, patch 16, 14x14 grid at 224
+
+embed:
+  image_size: 224
+  preprocessing: square_crop_then_bicubic_224   # T1-b option (i); PIL bicubic (anti-aliased)
+  normalisation: from_encoder_config            # each encoder's own mean/std (M6)
+  store_dtype: float16
+  tokens: cls_plus_grid
+  grid: 4                     # [§15 M4, user 2026-11-30] 4x4 mean-pooled cells; CLIP 14x14 uses uneven cells 4+3+4+3
+  patch_stats: [spread, max_dev]   # [§15 M4] stored as patch_spread [D] (per-dim std over patches) and patch_dev [2] (max, mean of ||p - mean||)
+  patch_temporal: [max, mean, std] # [§15 M4] per frame pair: per-patch change, stats over patches, from the sketches
+  patch_sketch_dim: 32        # [MD-8, MD-9] per-patch random projection (seed 42) stored so the change is computable across splice cuts
+  # patch_stats / patch_temporal need all patch tokens: computed on the GPU at extraction, full tokens discarded
+  variants: [std, qeq]        # [M3] both extracted; [§15 M5] std = headline, qeq = lower-bound control
+  qeq_short_side: 128
+
+heads:                        # [DECISION M4] defaults from spec §6.1
+  d_model: 128
+  dropout: 0.2
+  weight_decay: 0.03
+  schedule: cosine
+  tcn: {blocks: 4, kernel: 3, dilations: [1, 2, 4, 8], lr: 1.0e-3}
+  transformer: {layers: 2, heads: 4, lr: 3.0e-4, positions: relative}   # [§15 M7] RoPE/ALiBi-style; no absolute position
+  rung0b_d3_on_embeddings: PENDING     # [§15 M1]
+
+training:
+  clip_aux_topk: 2            # clip-level auxiliary loss on mean of top-k step logits (spec §6.2)
+  uncut_fraction: 0.4         # [M5]
+  splice_kinds: [RF, FR, RR, FF]
+  splice_part_rule: same_resolution_fps_ge_fstar   # [MD-7] the classical evaluation-splice rule (corrects §15 M2)
+  genvideo_splices: none      # [§15 M2] no same-resolution real/fake pairs exist
+  crop_seconds: [2, 4]
+  crop_policy_on_splices: contain_cut   # [§15 M7] random offset, crop always includes the cut
+  inference: full_length      # [§15 M7] headline; sliding training-length crops reported as a check
+  inference_check: sliding_crops
+  seeds_headline: 3           # [M6]
+  seeds_ablation: 1
+
+fusion:                       # [M7]
+  classical_feature_set: PENDING    # [§15 C6] 43 (leak-free) or 55
+  straddling_windows: PENDING       # [§15 B1] uncut-only / missing + feature dropout / re-decode
+
+eval:
+  step_to_window: mean        # [M8]; max as a variant
+  operating_points: [fpr1_val, fpr5_val, bestf1_val]   # [M-1 / §15 B3] all chosen on validation; 1 % = headline
+  precision: actual_mix_plus_balanced   # [M-2] headline on the test mix (+ prevalence); 50:50 precision as extra column
+  resolution_matched_subset: true   # [§15 M5] std evaluated on same-resolution real/fake subsets
+  bootstrap_resamples: 1000
+
+disk:
+  min_free_gb_mac: 15
+  min_free_gb_cloud: 3

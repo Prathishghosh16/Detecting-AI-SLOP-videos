@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.84640522875817,
+ "ap": 0.6355191928370791,
+ "recall_at_fpr": 0.10294117647058823,
+ "fpr_test": 0.0,
+ "window_auroc": 0.8138515252928304,
+ "n_fake_clips": 68,
+ "n_real_clips": 306,
+ "n_short_windows_test": 1,
+ "threshold": 1.3364672131915778,
+ "method": "svm43",
+ "fold": "t2v/sora_1080p",
+ "n_features_full": 43,
+ "params": {
+  "full": {
+   "m__C": "3",
+   "m__gamma": "0.03"
+  },
+  "reduced": {
+   "m__C": "30",
+   "m__gamma": "0.003"
+  }
+ },
+ "seconds": 43.9,
+ "config_hash": "ddda653dba0b"
+}

@@ -1,0 +1,3 @@
+dataset,fetch_s,decode_s,prim_s,n_frames,MB_per_video
+fakeparts,3.416,0.421,0.481,26.0,0.76
+genvideo,3.636,0.071,0.176,24.0,0.26

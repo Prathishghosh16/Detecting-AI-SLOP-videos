@@ -1,0 +1,92 @@
+{
+ "accounting": {
+  "facebook__dinov2-small/std": 100,
+  "facebook__dinov2-small/qeq": 100,
+  "openai__clip-vit-base-patch16/std": 100,
+  "openai__clip-vit-base-patch16/qeq": 100,
+  "failed": 0,
+  "ids": 100,
+  "missing": []
+ },
+ "timestamp_parity": {
+  "compared": 100,
+  "identical": 100
+ },
+ "nonfinite_values": 0,
+ "frames": {
+  "total": 2218
+ },
+ "disk_facebook__dinov2-small_std": {
+  "MB": 30.75,
+  "KB_per_frame": 13.86
+ },
+ "disk_facebook__dinov2-small_qeq": {
+  "MB": 30.75,
+  "KB_per_frame": 13.86
+ },
+ "disk_openai__clip-vit-base-patch16_std": {
+  "MB": 61.41,
+  "KB_per_frame": 27.69
+ },
+ "disk_openai__clip-vit-base-patch16_qeq": {
+  "MB": 61.41,
+  "KB_per_frame": 27.69
+ },
+ "std_vs_qeq_cosine": {
+  "facebook__dinov2-small/fakeparts/fake": 0.976,
+  "facebook__dinov2-small/fakeparts/real": 0.972,
+  "facebook__dinov2-small/genvideo/fake": 0.975,
+  "facebook__dinov2-small/genvideo/real": 0.978,
+  "openai__clip-vit-base-patch16/fakeparts/fake": 0.941,
+  "openai__clip-vit-base-patch16/fakeparts/real": 0.934,
+  "openai__clip-vit-base-patch16/genvideo/fake": 0.938,
+  "openai__clip-vit-base-patch16/genvideo/real": 0.915
+ },
+ "std_vs_qeq_cosine_vs_short_side_spearman": {
+  "facebook__dinov2-small": -0.244,
+  "openai__clip-vit-base-patch16": 0.128
+ },
+ "mps_vs_cpu_facebook__dinov2-small": {
+  "cls": 5.35330354978214e-06,
+  "grid": 2.2375083972292487e-06,
+  "patch_spread": 8.55740779570624e-07,
+  "patch_dev": 9.480897915636888e-07,
+  "patch_temporal": 7.79968650022056e-06
+ },
+ "mps_vs_cpu_openai__clip-vit-base-patch16": {
+  "cls": 1.1094390174548607e-05,
+  "grid": 2.0938166926498525e-05,
+  "patch_spread": 2.448485929562594e-06,
+  "patch_dev": 1.8672751593840076e-06,
+  "patch_temporal": 1.981342848011991e-06
+ },
+ "sanity_probe_auroc_5fold_n50": {
+  "facebook__dinov2-small/std/fakeparts": 0.736,
+  "facebook__dinov2-small/std/genvideo": 0.896,
+  "facebook__dinov2-small/qeq/fakeparts": 0.744,
+  "facebook__dinov2-small/qeq/genvideo": 0.92,
+  "openai__clip-vit-base-patch16/std/fakeparts": 0.912,
+  "openai__clip-vit-base-patch16/std/genvideo": 0.984,
+  "openai__clip-vit-base-patch16/qeq/fakeparts": 0.856,
+  "openai__clip-vit-base-patch16/qeq/genvideo": 0.968
+ },
+ "tcn_timing": {
+  "cpu": {
+   "s_per_epoch_1800_videos": 7.72,
+   "params": 246529
+  },
+  "mps": {
+   "s_per_epoch_1800_videos": 0.65,
+   "params": 246529
+  }
+ },
+ "extraction_timing": {
+  "videos": 100,
+  "frames": 2218,
+  "fetch_s_mean": 7.57,
+  "decode_s_mean": 1.52,
+  "embed_s_mean_all_encoders_variants": 8.32,
+  "embed_frames_per_s": 2.7,
+  "MB_downloaded": 181.5
+ }
+}

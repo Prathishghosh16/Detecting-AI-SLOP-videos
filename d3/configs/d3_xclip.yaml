@@ -1,0 +1,16 @@
+# D3 headline config. Every value mirrors the official repo (Zig-HS/D3 @ c798fbc);
+# see docs/d3_spec.md for file:line references.
+fps: 8                    # utils/video2frame.py:28  (ffmpeg -vf fps=8, timestamp based)
+segment_seconds: 3        # utils/video2frame.py:29  (ffmpeg -t 3)
+window_mode: repo         # repo: start=0 if dur<=3 else floor(U(0, dur-3)), seeded per video id
+                          # first: always start at 0 (paper wording)
+window_seed: 42           # utils/video2frame.py:49
+min_frames: 8             # data/datasets.py:41
+max_frames: 16            # data/datasets.py:44  (T=16 if >=16 frames else 8)
+crop_fraction: 0.1        # data/datasets.py:49  (removed from EACH side of the longer axis)
+resize: 224               # data/datasets.py:61  (cv2.INTER_LINEAR, no aspect preservation)
+color_order: bgr          # data/datasets.py:48  (cv2.imread, never converted)
+normalization: imagenet   # data/datasets.py:66
+encoder: xclip-b16        # models/D3_model.py:31-32, pooler_output
+dt: 0.125                 # paper; repo omits Δt (rank-invariant)
+metric: l2

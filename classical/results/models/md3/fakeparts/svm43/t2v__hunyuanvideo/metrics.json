@@ -1,0 +1,27 @@
+{
+ "clip_agg": "mean",
+ "auroc": 0.957035755478662,
+ "ap": 0.8583834459671427,
+ "recall_at_fpr": 0.16176470588235295,
+ "fpr_test": 0.0,
+ "window_auroc": 0.9348812707674852,
+ "n_fake_clips": 68,
+ "n_real_clips": 306,
+ "n_short_windows_test": 1,
+ "threshold": 1.4097489253114093,
+ "method": "svm43",
+ "fold": "t2v/hunyuanvideo",
+ "n_features_full": 43,
+ "params": {
+  "full": {
+   "m__C": "3",
+   "m__gamma": "0.03"
+  },
+  "reduced": {
+   "m__C": "30",
+   "m__gamma": "0.003"
+  }
+ },
+ "seconds": 43.7,
+ "config_hash": "ddda653dba0b"
+}

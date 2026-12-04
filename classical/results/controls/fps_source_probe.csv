@@ -1,0 +1,8 @@
+features,auroc
+all 55 (A+B+C+D),0.8957884440679288
+A second-order temporal,0.8010404648976627
+B optical flow,0.7967649075090707
+C spectrum (native crop),0.8238769091290785
+D residuals (native crop),0.8326584848839521
+C spectrum (resized),0.7513421727797812
+D residuals (resized),0.7548887266403973

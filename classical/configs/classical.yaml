@@ -1,0 +1,59 @@
+# Single source of truth for the classical pipeline (CLAUDE.md §2 "Determinism").
+# Every output file stores the hash of this config (classical.config.config_hash).
+# Open decisions are numbered as in CLAUDE.md §14; changes are logged in docs/decisions.md.
+
+seed: 42
+
+datasets:
+  genvideo:
+    url: https://modelscope.cn/datasets/cccnju/Gen-Video/resolve/master/GenVideo-Val.zip
+    # D-B: when several generators share a prompt id, keep one generator's video, chosen at random (seeded)
+    dedup_shared_prompts: true
+  fakeparts:
+    repo_id: hi-paris/FakeParts
+    revision: fd835f1ade0d81d70678be7b8266869b1d1015dc   # D-A: pinned 2026-11-02
+
+subset:                      # [DECISION 10]
+  real_per_dataset: 1500
+  fake_per_dataset: 1500
+  cosmos_test: 300          # D-D: held-out localisation test (from test-partition groups only)
+  cosmos_val: 300           # D-J: localiser tuning (from val-partition groups only)
+
+sampling:
+  f_star:                    # [DECISION 2] per dataset (D-C, from T1 audit results/audit/fstar.csv)
+    fakeparts: 5             # main benchmark; limited by YouTube-VOS reals / ROVI (5-6 fps)
+    genvideo: 3              # shortcut stress test; limited by MSR-VTT reals (all 3 fps)
+    cross_dataset: 3         # separate FakeParts extraction at 3 fps for cross-dataset runs
+  max_seconds: 8             # [DECISION 6] one seeded segment for long clips
+  min_frames: 3              # D-H: was 5; clips/windows with 3-4 frames are kept (e.g. HotShot = 1 s @ 3 fps)
+  second_order_min_frames: 5 # D-H: below this, the 10 acceleration columns are NaN (other 45 features used)
+  min_short_side: 64         # D-I: videos with short side < 64 px are discarded as unusable
+  square_size: 128
+  jpeg_q: null               # [DECISION 5] D-E: no JPEG re-encode (true artefacts kept; compression shortcut
+                             #   watched via feature-vs-bitrate correlations in T7)
+  crop_align: 16             # D-E: native crop origin on a multiple of 16 (codec / NPR grid alignment)
+  npr_channel: luma          # D-F: NPR on luma only (YUV 4:2:0 chroma is 2x-upsampled in every video)
+  spectral_input: crop128    # [DECISION 5] crop128 | crop128_resized
+
+windows:                     # [DECISION 3]
+  length_s: 2.0
+  hop_s: 1.0
+  max_windows_per_video: 4   # [DECISION 6]
+
+splits:
+  real_fractions: [0.6, 0.2, 0.2]
+
+threshold:
+  alpha: 0.01                # [DECISION 8]
+
+disk:
+  min_free_gb_mac: 45
+  min_free_gb_cloud: 3
+
+splices:                     # D-J (option b): FakeParts only, same resolution + fps parts, no rescaling
+  duration_s: [4, 8]
+  fake_fraction: [0.15, 0.35]
+  counts:                    # per partition; S1 limited by aligned inpainting pairs
+    val:  {S1: all, S2: 50, S3: 50, S4: 50}
+    test: {S1: all, S2: 100, S3: 100, S4: 100}
+  s1_methods: [inpainting/diffueraser, inpainting/propainter]
